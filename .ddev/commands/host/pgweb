@@ -1,0 +1,7 @@
+#!/bin/bash
+
+## Description: Open pgweb database browser
+## Usage: pgweb
+## Example: ddev pgweb
+
+xdg-open "https://pgweb.${DDEV_SITENAME}.ddev.site" 2>/dev/null || open "https://pgweb.${DDEV_SITENAME}.ddev.site" 2>/dev/null || echo "Open manually: https://pgweb.${DDEV_SITENAME}.ddev.site"
