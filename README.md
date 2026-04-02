@@ -1,4 +1,4 @@
-# Crucible
+# hookrelay
 
 A modern starter kit built with Next.js 16, featuring authentication,
 database integration, and a polished UI.
@@ -99,7 +99,7 @@ a containerized environment with PostgreSQL, Redis, and other services.
    ddev pnpm dev
    ```
 
-4. Access the app at [https://crucible.ddev.site](https://crucible.ddev.site)
+4. Access the app at [https://hookrelay.ddev.site](https://hookrelay.ddev.site)
 
 ### Available DDEV Commands
 

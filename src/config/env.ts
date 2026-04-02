@@ -5,16 +5,18 @@ export const env = createEnv({
     server: {
         DATABASE_URL: z.string().min(1),
         BETTER_AUTH_SECRET: z.string().min(32),
-        BETTER_AUTH_URL: z.string().url().optional(),
+        BETTER_AUTH_URL: z.url().optional(),
     },
     client: {
-        NEXT_PUBLIC_BETTER_AUTH_URL: z.string().url().optional(),
+        NEXT_PUBLIC_BETTER_AUTH_URL: z.url().optional(),
+        NEXT_PUBLIC_URL: z.url(),
     },
     runtimeEnv: {
         DATABASE_URL: process.env.DATABASE_URL,
         BETTER_AUTH_SECRET: process.env.BETTER_AUTH_SECRET,
         BETTER_AUTH_URL: process.env.BETTER_AUTH_URL,
         NEXT_PUBLIC_BETTER_AUTH_URL: process.env.NEXT_PUBLIC_BETTER_AUTH_URL,
+        NEXT_PUBLIC_URL: process.env.NEXT_PUBLIC_URL,
     },
     emptyStringAsUndefined: true,
 });
