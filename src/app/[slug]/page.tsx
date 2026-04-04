@@ -1,8 +1,7 @@
 import { notFound } from "next/navigation";
-import { Suspense } from "react";
 import { env } from "@/config/env";
-import { getProjectBySlug } from "@/features/project/api/get-project-by-slug";
 import APIUrl from "@/features/project/components/api-url";
+import { getProjectBySlug } from "@/features/project/project-queries";
 
 interface Props {
     params: Promise<{
@@ -11,16 +10,7 @@ interface Props {
 }
 
 export default async function Page({ params }: Props) {
-    return (
-        <Suspense fallback="...loading">
-            <Dashboard params={params} />
-        </Suspense>
-    );
-}
-
-async function Dashboard({ params }: Props) {
     const { slug } = await params;
-
     const project = await getProjectBySlug(slug);
 
     if (!project) {

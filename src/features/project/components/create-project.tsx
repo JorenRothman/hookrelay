@@ -5,7 +5,7 @@ import { useRouter } from "next/navigation";
 import { useAction } from "next-safe-action/hooks";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
-import { createProject } from "../actions/create";
+import { createProject } from "../project-actions";
 
 export default function CreateProject() {
     const [error, setError] = useState("");
